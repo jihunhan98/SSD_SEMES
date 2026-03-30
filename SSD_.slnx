@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="SSD_.vcxproj" />
+  <Project Path="SSD_.vcxproj" Id="b2ebbe97-2b2a-4644-9bb9-dccb4073e212" />
 </Solution>
